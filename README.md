@@ -5,17 +5,17 @@ Developed an end-to-end CRM Sales Analytics Dashboard in Tableau using a B2B sal
 
 The project transforms raw CRM data into actionable insights across:
 
-Sales performance
+-Sales performance
 
-Pipeline health
+-Pipeline health
 
-Product profitability
+-Product profitability
 
-Regional performance
+-Regional performance
 
-Forecasting & seasonality
+-Forecasting & seasonality
 
-Customer segmentation
+-Customer segmentation
 
 Built 8 interactive dashboards answering 40 business questions.
 
@@ -35,44 +35,44 @@ Built 8 interactive dashboards answering 40 business questions.
 
 🛠 Technical Skills Demonstrated
 
-Data Modeling & Relationship Building
+-Data Modeling & Relationship Building
 
-KPI Development & Performance Tracking
+-KPI Development & Performance Tracking
 
-Sales Funnel Analysis
+-Sales Funnel Analysis
 
-Cohort & Segmentation Analysis
+-Cohort & Segmentation Analysis
 
-Forecasting (Tableau built-in models)
+-Forecasting (Tableau built-in models)
 
-Executive-Level Dashboard Storytelling
+-Executive-Level Dashboard Storytelling
 
 📊 Dashboard Modules
 
-Data Overview & Coverage
+-Data Overview & Coverage
 
-Pipeline Health
+-Pipeline Health
 
-Industry & Customer Analysis
+-Industry & Customer Analysis
 
-Product Performance
+-Product Performance
 
-Sales Rep Performance
+-Sales Rep Performance
 
-Sales Cycle Optimization
+-Sales Cycle Optimization
 
-Trend & Forecast Analysis
+-Trend & Forecast Analysis
 
-Profitability & Segmentation Drivers
+-Profitability & Segmentation Drivers
 
 🎯 Business Value
 
 This project demonstrates the ability to:
 
-Translate business problems into analytical questions
+-Translate business problems into analytical questions
 
-Build executive-ready dashboards
+-Build executive-ready dashboards
 
-Identify revenue drivers and risk areas
+-Identify revenue drivers and risk areas
 
-Provide data-backed strategic recommendations
+-Provide data-backed strategic recommendations
